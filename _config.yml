@@ -176,6 +176,8 @@ collections:
     output: true
   awards:
     output: true
+  experiences:
+    output: true
 
 defaults:
   - scope:
@@ -216,6 +218,12 @@ defaults:
     values:
       layout: award
       permalink: /awards/:name/
+  - scope:
+      path: ""
+      type: experiences
+    values:
+      layout: experience
+      permalink: /experiences/:name/
 
 sass:
   style: compressed

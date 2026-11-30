@@ -1,0 +1,34 @@
+<script>
+  document.querySelectorAll('.publication-bib-toggle').forEach(function (button) {
+    if (button.dataset.bound === 'true') return;
+    button.dataset.bound = 'true';
+    button.addEventListener('click', function () {
+      var panel = button.closest('.publication-actions').querySelector('.publication-bib-content');
+      var expanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+    });
+  });
+
+  document.querySelectorAll('.publication-bib-copy').forEach(function (button) {
+    if (button.dataset.bound === 'true') return;
+    button.dataset.bound = 'true';
+    button.addEventListener('click', async function () {
+      var code = button.parentElement.querySelector('code').textContent;
+      try {
+        await navigator.clipboard.writeText(code);
+      } catch (error) {
+        var textarea = document.createElement('textarea');
+        textarea.value = code;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        textarea.remove();
+      }
+      button.textContent = 'Copied';
+      window.setTimeout(function () { button.textContent = 'Copy'; }, 1600);
+    });
+  });
+</script>

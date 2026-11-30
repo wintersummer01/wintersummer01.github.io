@@ -1,0 +1,23 @@
+{% comment %} Compact project rows for the slugs listed in the page's `related_projects` front matter. {% endcomment %}
+{% if page.related_projects and page.related_projects.size > 0 %}
+  <section class="related-works" aria-labelledby="related-works">
+    <h3 id="related-works">Related Works</h3>
+    <div class="related-works-list">
+      {% for slug in page.related_projects %}
+        {% assign project = site.data.projects | where: "slug", slug | first %}
+        {% if project %}
+          {% assign thumb = project.thumbnail | default: project.image %}
+          <a class="related-work" href="{{ project.url | relative_url }}">
+            {% if thumb %}
+              <span class="related-work-image" role="img" aria-label="{{ project.image_alt | default: project.title }}" style="background-image: url('{{ thumb | relative_url }}');"></span>
+            {% endif %}
+            <span class="related-work-body">
+              <strong class="related-work-title">{{ project.title }}</strong>
+              <span class="related-work-description">{{ project.description }}</span>
+            </span>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}

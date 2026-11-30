@@ -13,7 +13,7 @@ It reached an altitude of **593.8 m** and was successfully recovered by parachut
 </div>
 
 <figure class="project-gallery-image">
-  <img src="{{ '/assets/img/projects/rocket-the-dream-of-hana/launch.png' | relative_url }}" alt="Project Rocket launch sequence" loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/projects/rocket-the-dream-of-hana/launch.jpg' | relative_url }}" alt="Project Rocket launch sequence" loading="lazy" decoding="async">
   <figcaption>Launch sequence.</figcaption>
 </figure>
 
@@ -23,6 +23,6 @@ It reached an altitude of **593.8 m** and was successfully recovered by parachut
 </figure>
 
 <figure class="project-gallery-image">
-  <img src="{{ '/assets/img/projects/rocket-the-dream-of-hana/rocket-assembly.png' | relative_url }}" alt="Project Rocket structure and recovery components" loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/projects/rocket-the-dream-of-hana/rocket-assembly.jpg' | relative_url }}" alt="Project Rocket structure and recovery components" loading="lazy" decoding="async">
   <figcaption>Rocket structure and recovery system.</figcaption>
 </figure>

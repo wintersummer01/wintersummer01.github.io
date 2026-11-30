@@ -1,0 +1,89 @@
+# News items, newest first. `date` is used for year grouping; `date_label` is what is shown.
+# category: publication | demonstration | award | visit
+# publication: `id` of an entry in publications.yml; adds its BIB button.
+
+- date: 2026-11-11
+  date_label: Nov. 2026
+  category: demonstration
+  text: 'Demonstrated “Semantic Communications for Physical AI” with SK Telecom at the <strong>AI-RAN Alliance All-Member Meeting 2026</strong> in Seoul, Korea.'
+  links:
+    - label: Details
+      url: /demonstrations/ai-ran-alliance-amm-2026/
+    - label: Video
+      url: https://youtu.be/vSAVsnPltN0
+    - label: News
+      url: https://news.yonsei.ac.kr/kr/news/detail?bbSeq=36261&bbCategory=_BBCATE
+
+- date: 2026-11-01
+  date_label: Nov. 2026
+  category: publication
+  text: 'Our paper “Explainable Semantic Communications: Neural Encoder Interpretation and Prototype Validation” has been accepted to <em>IEEE Communications Magazine</em>.'
+  links:
+    - label: Details
+      url: /projects/semantic-communication-functional-interpretation/
+
+- date: 2026-08-01
+  date_label: Aug. 2026
+  category: publication
+  text: 'Our paper “Symbol Distributions in Semantic Communications: A Source-Channel Equilibrium Perspective” has been published in <em>IEEE Transactions on Communications</em>.'
+  publication: yoo2026symbol
+  links:
+    - label: Details
+      url: /projects/semantic-communication-symbol-distribution-analysis/
+    - label: Paper
+      url: https://doi.org/10.1109/TCOMM.2026.3721631
+
+- date: 2025-12-08
+  date_label: Dec. 2025
+  category: demonstration
+  text: 'Demonstrated “Secure Semantic Communications with Steganography” at <strong>IEEE GLOBECOM 2025</strong> in Taipei, Taiwan.'
+  links:
+    - label: Details
+      url: /demonstrations/ieee-globecom-2025/
+    - label: News
+      url: https://www.aitimes.kr/news/articleView.html?idxno=37696
+
+- date: 2025-10-01
+  date_label: Oct. 2025
+  category: publication
+  text: 'Our paper “Bridging Neural Networks and Wireless Systems with MIMO-OFDM Semantic Communications” has been published in <em>IEEE Wireless Communications</em>.'
+  publication: yoo2025bridging
+  links:
+    - label: Details
+      url: /projects/python-mimo-ofdm-prototyping/
+    - label: Paper
+      url: https://doi.org/10.1109/MWC.001.2500040
+
+- date: 2025-06-15
+  date_label: Jun. 2025
+  category: demonstration
+  text: 'Demonstrated “Real-Time Semantic Communications with Transparent AR Glasses” at <strong>IEEE IMS 2025</strong> in San Francisco, USA.'
+  links:
+    - label: Details
+      url: /demonstrations/ieee-ims-2025/
+
+- date: 2025-05-14
+  date_label: May 2025
+  category: demonstration
+  text: 'Demonstrated “Real-Time Semantic Communications with Transparent AR Glasses” at <strong>IEEE 6G Summit Dresden 2025</strong> in Dresden, Germany.'
+  links:
+    - label: Details
+      url: /demonstrations/ieee-6g-summit-dresden-2025/
+    - label: News
+      url: https://www.hani.co.kr/arti/economy/biznews/1198965.html
+
+- date: 2025-02-01
+  date_label: Feb. 2025
+  category: award
+  text: 'Received the <strong>Honor Prize</strong> at the 31st Samsung Humantech Paper Award, together with Hanju Yoo.'
+  links:
+    - label: Details
+      url: /awards/samsung-humantech-2025/
+
+- date: 2024-12-01
+  date_label: Dec. 2024
+  category: visit
+  text: 'Joined the <strong>Singapore University of Technology and Design (SUTD)</strong> as a visiting researcher, hosted by Prof. Jihong Park, for collaborative research on semantic communications (Dec. 2024 — Jan. 2025).'
+  links:
+    - label: Details
+      url: /experiences/sutd-visiting-researcher/

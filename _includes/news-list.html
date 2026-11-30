@@ -1,0 +1,54 @@
+{% assign news_labels = "publication:Publication,demonstration:Demonstration,award:Award,visit:Visit" | split: "," %}
+{% assign news_years = site.data.news | group_by_exp: "item", "item.date | date: '%Y'" %}
+<div class="news-list">
+  {% for year in news_years %}
+    <h2 class="news-year" id="news-{{ year.name }}">{{ year.name }}</h2>
+    <ul class="news-items">
+      {% for item in year.items %}
+        {% assign news_label = item.category | capitalize %}
+        {% for pair in news_labels %}
+          {% assign parts = pair | split: ":" %}
+          {% if parts[0] == item.category %}{% assign news_label = parts[1] %}{% endif %}
+        {% endfor %}
+        <li class="news-item">
+          <div class="news-meta">
+            <time class="news-date" datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date_label }}</time>
+            <span class="news-tag news-tag--{{ item.category }}">{{ news_label }}</span>
+          </div>
+          <div class="news-body">
+            <p>{{ item.text }}</p>
+            {% assign news_bibtex = nil %}
+            {% if item.publication %}
+              {% assign news_publication = site.data.publications | where: "id", item.publication | first %}
+              {% assign news_bibtex = news_publication.bibtex %}
+            {% endif %}
+            {% if item.links or news_bibtex %}
+              <div class="publication-actions">
+              <div class="resource-links">
+                {% comment %} Button order: internal links, BIB, then external links. {% endcomment %}
+                {% for link in item.links %}
+                  {% assign first_char = link.url | slice: 0 %}
+                  {% if first_char == "/" %}<a href="{{ link.url | relative_url }}">{{ link.label }}</a>{% endif %}
+                {% endfor %}
+                {% if news_bibtex %}<button type="button" class="publication-bib-toggle" aria-expanded="false">BIB</button>{% endif %}
+                {% for link in item.links %}
+                  {% assign first_char = link.url | slice: 0 %}
+                  {% unless first_char == "/" %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endunless %}
+                {% endfor %}
+              </div>
+              {% if news_bibtex %}
+                <div class="publication-bib-content" hidden>
+                  <button type="button" class="publication-bib-copy">Copy</button>
+                  <pre><code>{{ news_bibtex | escape }}</code></pre>
+                </div>
+              {% endif %}
+              </div>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+</div>
+
+{% include publication-bib-script.html %}

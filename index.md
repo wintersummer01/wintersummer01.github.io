@@ -202,6 +202,7 @@ permalink: /
   <p class="mobile-profile-summary">My research interests include <strong>AI-RAN</strong>, <strong>semantic communications</strong>, and <strong>real-world wireless prototyping</strong>, and I also love solving problems across social domains through practical technological solutions.</p>
   <div class="resource-links mobile-profile-links">
     <a href="{{ '/assets/pdf/Dongha_Choi_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">CV</a>
+    <a href="{{ '/news/' | relative_url }}">News</a>
   </div>
 </section>
 
@@ -237,6 +238,16 @@ permalink: /
 
 <div class="cv-section-title" id="demonstrations">System Demonstrations</div>
 <div class="cv-grid">
+  <div class="cv-when">Nov. 11&ndash;13, 2026</div>
+  <div class="cv-item">
+    Exhibitor, <span class="cv-org">AI-RAN Alliance All-Member Meeting 2026 (Seoul, Korea)</span><br>
+    <span class="cv-note">Demonstrated “Semantic Communications for Physical AI” with SK Telecom.</span>
+    <div class="resource-links">
+      <a href="{{ '/demonstrations/ai-ran-alliance-amm-2026/' | relative_url }}">Details</a>
+      <a href="https://youtu.be/vSAVsnPltN0" target="_blank" rel="noopener noreferrer">Video</a>
+      <a href="https://news.yonsei.ac.kr/kr/news/detail?bbSeq=36261&bbCategory=_BBCATE" target="_blank" rel="noopener noreferrer">News</a>
+    </div>
+  </div>
   <div class="cv-when">Dec. 8&ndash;12, 2025</div>
   <div class="cv-item">
     Exhibitor, <span class="cv-org">IEEE GLOBECOM 2025 (Taipei, Taiwan)</span><br>
@@ -303,6 +314,9 @@ permalink: /
     <span class="cv-org">Visiting Researcher</span>, <br> 
     Singapore University of Technology and Design (SUTD), Singapore<br>
     <span class="cv-note">Hosted by Prof. Jihong Park. Conducted collaborative research on semantic communications.</span>
+    <div class="resource-links">
+      <a href="{{ '/experiences/sutd-visiting-researcher/' | relative_url }}">Details</a>
+    </div>
   </div>
 
   <div class="cv-when">2022&nbsp;&mdash;&nbsp;2025</div>

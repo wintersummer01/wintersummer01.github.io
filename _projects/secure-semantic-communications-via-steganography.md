@@ -28,7 +28,14 @@ We validated the method on a Python-based, LTE-compliant 1.4 MHz MIMO-OFDM testb
 
 ### Related Demonstrations
 
-This system was demonstrated live at **IEEE GLOBECOM 2025**, held December 8–12, 2025, in Taipei, Taiwan.
+Presented as part of **“Semantic Communications for Physical AI”** at the **AI-RAN Alliance All-Member Meeting 2026**, held November 11–13, 2026, in Seoul, Korea.
+
+<div class="resource-links">
+  <a href="{{ '/demonstrations/ai-ran-alliance-amm-2026/' | relative_url }}">Demo Details</a>
+  <a href="https://youtu.be/vSAVsnPltN0" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+
+This system was also demonstrated live at **IEEE GLOBECOM 2025**, held December 8–12, 2025, in Taipei, Taiwan.
 
 <div class="resource-links">
   <a href="{{ '/demonstrations/ieee-globecom-2025/' | relative_url }}">Demo Details</a>

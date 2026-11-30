@@ -5,6 +5,8 @@ dates: June 15–20, 2025
 location: Moscone Center, San Francisco, USA
 image: /assets/img/demonstrations/ims-2025/optimized/booth-demo.jpg
 description: Real-Time Semantic Communications with Transparent AR Glasses, demonstrated at IEEE IMS 2025.
+related_projects:
+  - python-mimo-ofdm-prototyping
 ---
 
 **Demo:** Real-Time Semantic Communications with Transparent AR Glasses  
@@ -13,8 +15,7 @@ description: Real-Time Semantic Communications with Transparent AR Glasses, demo
 This demonstration was presented in collaboration with Sensorview.
 
 <div class="resource-links demonstration-links">
-  <a href="{{ '/projects/python-mimo-ofdm-prototyping/' | relative_url }}">Details</a>
-  <a href="https://ims-ieee.org/" target="_blank" rel="noopener noreferrer">Conference</a>
+  <a href="https://ims-ieee.org/" target="_blank" rel="noopener noreferrer">Official</a>
 </div>
 
 ### Photos

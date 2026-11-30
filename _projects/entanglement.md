@@ -12,5 +12,5 @@ slug: entanglement
 
 ### Exhibition
 
-**Data Distorted**, XR Lab, Ulsan Art Museum, Ulsan, South Korea<br>
+**Data Distorted**, XR Lab, Ulsan Art Museum, Ulsan, Korea<br>
 July 4 – August 15, 2023

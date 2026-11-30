@@ -16,6 +16,10 @@
         <span><a href="{{ '/' | relative_url }}">Home</a></span>
         <span><a href="{{ '/#awards' | relative_url }}">Awards</a></span>
         <span>{{ page.title }}</span>
+      {% elsif page.collection == 'experiences' %}
+        <span><a href="{{ '/' | relative_url }}">Home</a></span>
+        <span><a href="{{ '/#experiences' | relative_url }}">Experience</a></span>
+        <span>{{ page.title }}</span>
       {% elsif paths.size == 0 or page.layout == 'home' %}
         <span>{{ site.data.locales[include.lang].tabs.home | capitalize }}</span>
       {% else %}
@@ -42,6 +46,8 @@
         <a class="topbar-section-link" href="{{ '/#demonstrations' | relative_url }}">Demonstrations</a>
       {% elsif page.collection == 'awards' %}
         <a class="topbar-section-link" href="{{ '/#awards' | relative_url }}">Awards</a>
+      {% elsif page.collection == 'experiences' %}
+        <a class="topbar-section-link" href="{{ '/#experiences' | relative_url }}">Experience</a>
       {% elsif page.layout == 'home' %}
         {{ site.data.locales[include.lang].title | default: site.title }}
       {% else %}
